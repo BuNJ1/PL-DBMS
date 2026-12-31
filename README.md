@@ -21,6 +21,11 @@ A MySQL 8 parking management database (ANPR gates, sessions, payments, reports),
 
 Known limits: a database superuser can still bypass these controls. See [the security report](docs/SECURITY_REPORT.md).
 
+## Screenshots
+The audit log rejects deletion, even from the root account:
+
+![DELETE on AUDIT_LOG rejected with error 1644](docs/img/audit-append-only.png)
+
 ## Data model
 ```mermaid
 erDiagram
